@@ -1,0 +1,15 @@
+# CI changes only newTag, one commit per release
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: churn
+resources:
+  - namespace.yaml
+  - deployment.yaml
+  - service.yaml
+  - hpa.yaml
+  - gateway.yaml
+  - servicemonitor.yaml
+images:
+  - name: churn-api
+    newName: ghcr.io/GH_USER_LOWER/REPO_NAME_LOWER
+    newTag: FIRST_IMAGE_TAG
