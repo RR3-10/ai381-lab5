@@ -1,4 +1,4 @@
-"""Churn prediction service.
+"""Churn prediction service (Lab 5: delivered by GitOps).
 
     uvicorn src.app.main:app --port 8000
 
